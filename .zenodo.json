@@ -1,0 +1,27 @@
+{
+  "title": "Formal Resolution of Open Problem 18 (Basheer, Ahmad & Ali, 2022): Constructive Exponentiation and Root Extraction in n-Cyclic Refined Neutrosophic Fields",
+  "description": "<p>This work resolves Open Problem 18 (FORM-20223) from A. Alrida Basheer, Katy D. Ahmad, and Rozina Ali, <em>On Some Open Problems About n-Cyclic Refined Neutrosophic Rings And Number Theory</em> (<em>Journal of Neutrosophic and Fuzzy Systems</em> 3(2), 2022, pp. 37–42, DOI 10.54216/jnfs.030204), asking for an algorithm to compute exponents in an <em>n</em>-cyclic refined neutrosophic field <em>F</em>ₙ(<em>I</em>) = {<em>a</em>₀ + <em>a</em>₁<em>I</em>₁ + … + <em>a</em>ₙ<em>I</em>ₙ : <em>a</em>ᵢ ∈ <em>F</em>} with <em>I</em>ᵢ<em>I</em>ⱼ = <em>I</em>₍ᵢ₊ⱼ₎ ₘₒₔ ₙ (residue 0 as <em>I</em>ₙ), especially in the complex field case.</p><p>We develop a complete constructive theory and algorithmic suite for exponentiation in <em>F</em>ₙ(<em>I</em>) across all fields <em>F</em> and integers <em>n</em> ≥ 1. Combining universal splitting of <em>F</em>ₙ(<em>I</em>) with binary exponentiation yields exact general-field exponentiation algorithms. In the semisimple regime where <em>F</em> contains primitive <em>n</em>-th roots of unity and char(<em>F</em>) ∤ <em>n</em> (including the complex case), spectral discrete Fourier transform (DFT) diagonalization produces orthogonal idempotents that decouple multiplication completely, yielding closed-form natural, integer, complex, and neutrosophic exponentiation formulas together with an exact characterization of <em>k</em>-th roots. We also prove a sharp characteristic obstruction showing diagonalization fails precisely when char(<em>F</em>) ∣ <em>n</em>, and instantiate the complex case concretely over ℚ(<em>i</em>) ⊂ ℂ.</p><p>All algorithms and theorems are formally verified in <code>OpenProblem18.lean</code> (3,015 lines), a standalone zero-import <code>Init</code>-only Lean 4 (v4.36.0) file using only standard axioms, paired with a stdlib-only Python suite (<code>verify_all.py</code>). Repository: https://github.com/sntntHb/neutrosophic-exponents-op18-lean4.</p>",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "neutrosophic rings",
+    "exponentiation algorithms",
+    "discrete Fourier transform",
+    "orthogonal idempotents",
+    "commutative algebra"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.54216/jnfs.030204",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ]
+}

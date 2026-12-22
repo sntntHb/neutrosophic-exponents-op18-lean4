@@ -1,6 +1,6 @@
 # FORM-20223 — Complete Constructive Lean 4 Resolution of Open Problem 18
 
-[![unsolved-science PR #5029](https://img.shields.io/badge/unsolved--science-PR%20%235029-blue)](https://github.com/Okidoki9903/unsolved-science/pull/5029)
+[![unsolved-science PR #5029](https://img.shields.io/badge/unsolved--science-PR%20%235029-blue)](https://github.com/Okidoki9903/unsolved-science/pull/5029) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25542880.svg)](https://doi.org/10.5281/zenodo.25542880)
 
 [![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue.svg)](https://lean-lang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
@@ -27,3 +27,9 @@ python verify_all.py
 ```
 
 Expected output ends with `ALL CHECKS PASSED` (0 errors, 0 warnings, standard Lean 4 axioms only).
+
+## Citation
+
+- **Version DOI (`v1.0.0`):** [10.5281/zenodo.25542880](https://doi.org/10.5281/zenodo.25542880)
+- **Concept DOI (all versions):** [10.5281/zenodo.25542879](https://doi.org/10.5281/zenodo.25542879)
+- **Zenodo Record:** https://zenodo.org/record/25542880
